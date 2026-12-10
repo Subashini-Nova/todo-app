@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>My To-Do List</h1>
+
+    <form id="form">
+      <input type="text" id="text" placeholder="Enter a task" aria-label="New task" autocomplete="off">
+      <button type="submit">Add</button>
+    </form>
+
+    <div class="filters">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="active">Active</button>
+      <button data-filter="done">Done</button>
+    </div>
+
+    <ul id="list"></ul>
+
+    <div class="footer">
+      <p id="count">0 left</p>
+      <button id="clear">Clear completed</button>
+    </div>
+  </main>
+</body>
+</html>
